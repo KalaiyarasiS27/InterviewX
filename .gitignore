@@ -1,0 +1,28 @@
+# Dependency directories
+node_modules/
+backend/target/
+frontend/dist/
+
+# Databases & local persistent storage
+data/
+backend/data/
+
+# IDE configurations
+.idea/
+.vscode/
+*.iml
+
+# OS and system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+backend/hs_err_pid*
+backend/replay_pid*
+
+# Antigravity/agent scratch/brain logs
+.gemini/
+.agents/
+scratch/

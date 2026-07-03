@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: interviewx-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:h2:file:./data/interviewprep;MODE=PostgreSQL
+      - SPRING_JPA_DATABASE_PLATFORM=org.hibernate.dialect.H2Dialect
+      - APP_AI_PROVIDER=gemini
+    volumes:
+      - backend-data:/app/data
+    restart: always
+
+  frontend:
+    build: ./frontend
+    container_name: interviewx-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: always
+
+volumes:
+  backend-data:

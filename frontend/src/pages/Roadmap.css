@@ -1,0 +1,60 @@
+.roadmap-grid-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .roadmap-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.week-card {
+  border-left: 4px solid var(--primary);
+}
+
+.week-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.week-badge {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--primary);
+}
+
+.project-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.75rem;
+  background-color: var(--secondary-glow);
+  color: var(--secondary);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: var(--radius-sm);
+}
+
+.roadmap-resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--primary);
+  text-decoration: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  background-color: var(--bg-nav);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.roadmap-resource-link:hover {
+  border-color: var(--primary);
+  background-color: var(--primary-glow);
+  transform: translateY(-1px);
+}

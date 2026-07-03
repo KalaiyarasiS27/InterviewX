@@ -1,0 +1,207 @@
+.mock-setup-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 800px) {
+  .mock-setup-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.history-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background-color: var(--bg-nav);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.history-list-item:hover {
+  border-color: var(--primary);
+  background-color: var(--bg-card-hover);
+}
+
+.h-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.h-details h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.h-details span {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.score-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+
+.score-badge.good { background-color: rgba(16, 185, 129, 0.1); color: var(--accent-green); }
+.score-badge.avg { background-color: rgba(245, 158, 11, 0.1); color: var(--accent-amber); }
+.score-badge.bad { background-color: rgba(244, 63, 94, 0.1); color: var(--accent-red); }
+
+/* Loading state pulse */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.1); opacity: 1; }
+}
+
+.sparkles-loading-icon {
+  color: var(--primary);
+  animation: pulse 2s infinite ease-in-out;
+}
+
+/* Active Mock screen styles */
+.active-question-card {
+  padding: 2.5rem;
+}
+
+.question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+
+.question-index {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.question-prompt {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.4;
+}
+
+/* Speech Button */
+.speech-btn {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  padding: 0;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.speech-btn:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+  background-color: var(--primary-glow);
+}
+
+.speech-btn.listening {
+  background-color: var(--accent-red);
+  color: white;
+  border-color: var(--accent-red);
+  box-shadow: 0 0 15px rgba(244, 63, 94, 0.5);
+  animation: pulse 1.5s infinite;
+}
+
+/* Scorecard styles */
+.score-summary-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.score-radial-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.score-radial {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.score-radial.good { color: var(--accent-green); filter: drop-shadow(0 0 12px rgba(16, 185, 129, 0.3)); }
+.score-radial.avg { color: var(--accent-amber); filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.3)); }
+.score-radial.bad { color: var(--accent-red); filter: drop-shadow(0 0 12px rgba(244, 63, 94, 0.3)); }
+
+.score-radial .max {
+  font-size: 1.25rem;
+  color: var(--text-muted);
+}
+
+.evaluation-item-card {
+  border-left: 4px solid var(--border);
+}
+
+.evaluation-item-card:hover {
+  border-left-color: var(--primary);
+}
+
+.eval-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.eval-score-badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.eval-sub-box {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-nav);
+  border: 1px solid var(--border);
+}
+
+.eval-sub-box h5 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.eval-sub-box p {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.feedback-box {
+  border-color: rgba(99, 102, 241, 0.2);
+}

@@ -1,0 +1,48 @@
+.jobmatch-grid-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 950px) {
+  .jobmatch-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-card textarea {
+  resize: vertical;
+}
+
+.selectors-card select {
+  cursor: pointer;
+}
+
+.results-card {
+  height: 100%;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1.5rem;
+}
+
+.skills-gap-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .skills-gap-grid {
+    grid-template-columns: 1fr;
+  }
+}
